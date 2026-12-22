@@ -1,0 +1,171 @@
+<resources>
+    <string name="app_name">Flower</string>
+    <string name="flower_title">Flower</string>
+
+    <!-- Navigation & Petals -->
+    <string name="nav_new_entry">New entry</string>
+    <string name="nav_finish_entries">Entries to reflect on</string>
+    <string name="nav_entries">Entries</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Body Parts -->
+    <string name="body_part_head">Head</string>
+    <string name="body_part_neck">Neck</string>
+    <string name="body_part_chest">Chest</string>
+    <string name="body_part_stomach">Stomach</string>
+    <string name="body_part_right_arm">Right arm</string>
+    <string name="body_part_left_arm">Left arm</string>
+    <string name="body_part_right_leg">Right leg</string>
+    <string name="body_part_left_leg">Left leg</string>
+
+    <!-- Step 1: Capture the Moment -->
+    <string name="step1_title">Capture the moment</string>
+    <string name="step2_reflection">Reflection</string>
+    <string name="step2_title_gray">Reflect later</string>
+    <string name="save_and_close">Save &amp; close</string>
+    <string name="what_happening_label">What\'s happening?</string>
+    <string name="what_afraid_label">What are you worried might happen?</string>
+    <string name="anxiety_level_now">Anxiety level right now</string>
+    <string name="calm">Calm</string>
+    <string name="very_anxious">Very anxious</string>
+    <string name="body_area_optional">Body areas (optional)</string>
+    <string name="add_body_areas">Add body areas (optional)</string>
+    <string name="body_areas_expanded">Expanded</string>
+    <string name="body_areas_collapsed">Collapsed</string>
+    <string name="date_and_time">Date and time</string>
+    <string name="save_entry">Save entry</string>
+
+    <!-- Step 2: Reflect and Complete -->
+    <string name="complete_entry_title">Complete entry</string>
+    <string name="step1_completed_badge">Captured</string>
+    <string name="initial_anxiety_level">Initial anxiety level</string>
+    <string name="how_did_you_respond">How did you respond?</string>
+    <string name="select_all_apply">Select all that apply</string>
+    <string name="what_actually_happened_label">What actually happened?</string>
+    <string name="what_actually_happened_hint">E.g. The sensation went away after some time and nothing serious happened…</string>
+    <string name="what_did_you_learn_label">What did you learn?</string>
+    <string name="what_did_you_learn_hint">E.g. This was likely a harmless sensation. I can handle uncertainty better next time…</string>
+    <string name="current_anxiety_level">Current anxiety level</string>
+    <string name="mark_as_completed">Mark as completed</string>
+
+    <!-- Safety Behaviors -->
+    <string name="behavior_checked_online">Checked symptoms online</string>
+    <string name="behavior_checked_body">Checked my body</string>
+    <string name="behavior_sought_reassurance">Sought reassurance</string>
+    <string name="behavior_avoided_activity">Avoided an activity</string>
+    <string name="behavior_continued_normal">Continued my normal activity</string>
+    <string name="behavior_other">Other</string>
+
+    <!-- Entries List -->
+    <string name="pending_tab">To reflect on</string>
+    <string name="completed_tab">Completed</string>
+    <string name="pending_badge">To reflect on</string>
+    <string name="no_saved_entries">No entries yet</string>
+    <string name="no_matching_entries">No entries match this search</string>
+
+    <!-- Settings -->
+    <string name="settings_text">Settings</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="theme_setting">Theme</string>
+    <string name="system_default">System</string>
+    <string name="languge_text">Language</string>
+    <string name="section_notifications">Notifications</string>
+    <string name="reflection_reminders">Reflection reminders</string>
+    <string name="reflection_reminders_sub">Get a reminder when entries are waiting for reflection.</string>
+    <string name="reminder_time">Reminder time</string>
+    <string name="section_diary">Diary</string>
+    <string name="section_data">Data</string>
+    <string name="export_data">Export data</string>
+    <string name="import_csv">Import from CSV</string>
+    <string name="delete_all_data">Delete all data</string>
+    <string name="delete_all_confirmation_title">Delete All Data?</string>
+    <string name="delete_all_confirmation_message">This action will permanently delete all your diary entries. This cannot be undone.</string>
+    <string name="section_about">About</string>
+    <string name="about_app">About the app</string>
+    <string name="support">Support</string>
+    <string name="send_feedback">Send Feedback</string>
+    <string name="feedback_subject">Flower CBT Diary Feedback</string>
+    <string name="about_app_description">Flower is a Cognitive Behavioral Therapy (CBT) diary app specifically designed for managing health anxiety. Created as a university qualification project.</string>
+
+    <!-- Dialogs & Buttons -->
+    <string name="ok">OK</string>
+    <string name="delete_entry">Delete</string>
+    <string name="delete_confirmation_title">Delete Entry?</string>
+    <string name="delete_confirmation_msg">Are you sure you want to permanently delete this entry?</string>
+    <string name="cancel">Cancel</string>
+    <string name="welcome_title">Welcome to Flower!</string>
+    <string name="welcome_lang_choice">Before we start, please choose your language:</string>
+    <string name="welcome_disclaimer">Keep in mind: Flower is a self-help tool, not a substitute for professional therapy.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_week">Week</string>
+    <string name="filter_month">Month</string>
+    <string name="search_hint">Search entries…</string>
+
+    <!-- Legacy / Stats -->
+    <string name="what_happened">What happened:</string>
+    <string name="nav_stats">Statistics</string>
+    <string name="stats_filtered_total">In selected period</string>
+    <string name="stats_proportion_title">Entries</string>
+    <string name="stats_filled_entries">Completed</string>
+    <string name="stats_top_regions">Most recorded body areas</string>
+    <string name="stats_no_data">No data recorded</string>
+    <string name="diary_save_failed">Could not save the entry. Try again.</string>
+    <string name="diary_delete_failed">Could not delete the entry data. Try again.</string>
+    <string name="diary_entry_deleted">Entry deleted.</string>
+    <string name="diary_entries_deleted">All local entries deleted.</string>
+    <string name="diary_load_failed">Could not open the diary.</string>
+    <string name="retry_action">Try again</string>
+    <string name="diary_entry_missing">This entry is no longer available.</string>
+    <string name="diary_export_failed">Could not export the diary.</string>
+    <string name="diary_exported">Diary exported.</string>
+    <string name="diary_import_failed">Could not import this Flower CSV. No entries were added.</string>
+    <string name="diary_imported">Entries imported: %1$d</string>
+    <string name="reminder_permission_explanation">Enable Flower notifications to receive optional reflection reminders.</string>
+    <string name="open_notification_settings">Notification settings</string>
+    <string name="reminder_notification">Take a moment to reflect when you are ready.</string>
+    <string name="body_area_setting">Show body areas</string>
+    <string name="default_anxiety_setting">Default anxiety level</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="save_setting">Save</string>
+    <string name="export_privacy_notice">This CSV contains readable diary information. Choose a destination you trust and keep the exported file private.</string>
+    <string name="privacy_details">Privacy and data</string>
+    <string name="privacy_explanation">Diary entries stay on this device unless you export them. Flower excludes diary data and its preferences from Android backup and device transfer. Exports are readable files at locations you choose. Deleting all entries or removing the app leaves previously exported files wherever you saved them.</string>
+    <string name="show_welcome_again">Show welcome information</string>
+    <string name="search_action">Search</string>
+    <string name="completed_entry_status">Completed</string>
+    <string name="other_behavior_detail">Describe your other response</string>
+    <string name="back_action">Back</string>
+    <string name="chart_monthly">Entries per month</string>
+    <string name="chart_daily">Entries per day</string>
+    <string name="no_completed_measurements">Complete an entry to compare anxiety levels.</string>
+    <string name="stats_anxiety">Anxiety in completed entries</string>
+    <string name="show_chart_values">Show chart values</string>
+    <string name="hide_chart_values">Hide chart values</string>
+    <string name="edit_entry_title">Edit entry</string>
+    <string name="body_area_setting_explanation">Turn on to note where you feel physical sensations. If you prefer not to focus on them, turn it off for a simpler entry form.</string>
+    <string name="stats_today">Created today</string>
+    <string name="import_preview_title">Review import</string>
+    <string name="import_preview_summary">Entries in this file: %1$d. Matching entries will be skipped when you confirm. Long text is shortened here.</string>
+    <string name="import_preview_confirm">Import entries</string>
+    <string name="import_preview_entry">Entry %1$d · %2$s</string>
+    <string name="import_preview_completed_at">Completed at</string>
+    <string name="import_preview_empty">The CSV contains no diary entries.</string>
+    <string name="anxiety_score">%1$d / 100</string>
+    <string name="confirm_final_anxiety">Confirm rating of %1$d out of 100</string>
+    <string name="confirm_final_anxiety_hint">Set the slider to how you feel now, then confirm the rating. It can stay the same as your initial rating.</string>
+    <string name="diary_text_limit">Each diary text field can contain up to %1$d characters.</string>
+    <string name="diary_export_limit">The diary exceeds the CSV restore limits. No backup was written.</string>
+    <string name="diary_import_limit">This CSV exceeds the supported diary size. No entries were added.</string>
+    <string name="edit_capture">Edit first part</string>
+    <string name="edit_reflection">Edit reflection</string>
+    <string name="save_and_return_to_reflection">Save and return to reflection</string>
+    <string name="no_pending_entries">No entries waiting for reflection</string>
+    <string name="no_completed_entries">No completed entries yet</string>
+    <string name="clear_entry_search">Clear search</string>
+    <string name="view_all_entries">View all entries</string>
+    <string name="discard_draft_title">Discard unsaved changes?</string>
+    <string name="discard_draft_message">Your unsaved changes will be lost.</string>
+    <string name="discard_draft">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+</resources>

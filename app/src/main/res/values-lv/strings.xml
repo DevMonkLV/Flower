@@ -1,0 +1,171 @@
+<resources>
+    <string name="app_name">Flower</string>
+    <string name="flower_title">Flower</string>
+
+    <!-- Navigation & Petals -->
+    <string name="nav_new_entry">Jauns ieraksts</string>
+    <string name="nav_finish_entries">Ieraksti pārdomām</string>
+    <string name="nav_entries">Ieraksti</string>
+    <string name="nav_settings">Iestatījumi</string>
+
+    <!-- Body Parts -->
+    <string name="body_part_head">Galva</string>
+    <string name="body_part_neck">Kakls</string>
+    <string name="body_part_chest">Krūtis</string>
+    <string name="body_part_stomach">Vēders</string>
+    <string name="body_part_right_arm">Labā roka</string>
+    <string name="body_part_left_arm">Kreisā roka</string>
+    <string name="body_part_right_leg">Labā kāja</string>
+    <string name="body_part_left_leg">Kreisā kāja</string>
+
+    <!-- Step 1: Capture the Moment -->
+    <string name="step1_title">Fiksē brīdi</string>
+    <string name="step2_reflection">Pārdomas</string>
+    <string name="step2_title_gray">Pārdomā vēlāk</string>
+    <string name="save_and_close">Saglabāt un aizvērt</string>
+    <string name="what_happening_label">Kas notiek?</string>
+    <string name="what_afraid_label">Par ko tu raizējies?</string>
+    <string name="anxiety_level_now">Trauksmes līmenis šobrīd</string>
+    <string name="calm">Miers</string>
+    <string name="very_anxious">Ļoti trauksmaini</string>
+    <string name="body_area_optional">Ķermeņa zonas (pēc izvēles)</string>
+    <string name="add_body_areas">Pievienot ķermeņa zonas (pēc izvēles)</string>
+    <string name="body_areas_expanded">Izvērsts</string>
+    <string name="body_areas_collapsed">Sakļauts</string>
+    <string name="date_and_time">Datums un laiks</string>
+    <string name="save_entry">Saglabāt ierakstu</string>
+
+    <!-- Step 2: Reflect and Complete -->
+    <string name="complete_entry_title">Pabeigt ierakstu</string>
+    <string name="step1_completed_badge">Fiksēts</string>
+    <string name="initial_anxiety_level">Sākotnējais trauksmes līmenis</string>
+    <string name="how_did_you_respond">Kā tu reaģēji?</string>
+    <string name="select_all_apply">Izvēlies visu, kas atbilst</string>
+    <string name="what_actually_happened_label">Kas patiesībā notika?</string>
+    <string name="what_actually_happened_hint">Piem., Sajūta pārgāja pēc kāda laika un nekas nopietns nenotika…</string>
+    <string name="what_did_you_learn_label">Ko tu iemācījies?</string>
+    <string name="what_did_you_learn_hint">Piem., Šī visticamāk bija nekaitīga sajūta. Nākamreiz es spēšu labāk tikt galā ar nenoteiktību…</string>
+    <string name="current_anxiety_level">Pašreizējais trauksmes līmenis</string>
+    <string name="mark_as_completed">Atzīmēt kā pabeigtu</string>
+
+    <!-- Safety Behaviors -->
+    <string name="behavior_checked_online">Pārbaudīju simptomus internetā</string>
+    <string name="behavior_checked_body">Pārbaudīju savu ķermeni</string>
+    <string name="behavior_sought_reassurance">Meklēju nomierinājumu pie citiem</string>
+    <string name="behavior_avoided_activity">Izvairījos no kādas aktivitātes</string>
+    <string name="behavior_continued_normal">Turpināju savas parastās aktivitātes</string>
+    <string name="behavior_other">Cits</string>
+
+    <!-- Entries List -->
+    <string name="pending_tab">Gaida pārdomas</string>
+    <string name="completed_tab">Pabeigti</string>
+    <string name="pending_badge">Gaida pārdomas</string>
+    <string name="no_saved_entries">Vēl nav ierakstu</string>
+    <string name="no_matching_entries">Meklējumam neatbilst neviens ieraksts</string>
+
+    <!-- Settings -->
+    <string name="settings_text">Iestatījumi</string>
+    <string name="section_appearance">Izskats</string>
+    <string name="theme_setting">Tēma</string>
+    <string name="system_default">Kā ierīcē</string>
+    <string name="languge_text">Valoda</string>
+    <string name="section_notifications">Paziņojumi</string>
+    <string name="reflection_reminders">Pārdomu atgādinājumi</string>
+    <string name="reflection_reminders_sub">Saņem atgādinājumu, ja ir ieraksti, kas gaida pārdomas.</string>
+    <string name="reminder_time">Atgādinājuma laiks</string>
+    <string name="section_diary">Dienasgrāmata</string>
+    <string name="section_data">Dati</string>
+    <string name="export_data">Eksportēt datus</string>
+    <string name="import_csv">Importēt no CSV</string>
+    <string name="delete_all_data">Dzēst visus datus</string>
+    <string name="delete_all_confirmation_title">Dzēst visus datus?</string>
+    <string name="delete_all_confirmation_message">Visi tavi dienasgrāmatas ieraksti tiks neatgriezeniski dzēsti.</string>
+    <string name="section_about">Par lietotni</string>
+    <string name="about_app">Par lietotni</string>
+    <string name="support">Atbalsts</string>
+    <string name="send_feedback">Sūtīt atsauksmi</string>
+    <string name="feedback_subject">Flower KBT dienasgrāmatas atsauksme</string>
+    <string name="about_app_description">Flower ir Kognitīvi biheiviorālās terapijas (KBT) dienasgrāmata, kas īpaši izstrādāta veselības trauksmes mazināšanai. Izstrādāta kā universitātes kvalifikācijas darbs.</string>
+
+    <!-- Dialogs & Buttons -->
+    <string name="ok">Labi</string>
+    <string name="delete_entry">Dzēst</string>
+    <string name="delete_confirmation_title">Dzēst ierakstu?</string>
+    <string name="delete_confirmation_msg">Vai tiešām vēlies neatgriezeniski dzēst šo ierakstu?</string>
+    <string name="cancel">Atcelt</string>
+    <string name="welcome_title">Laipni lūdzam Flower!</string>
+    <string name="welcome_lang_choice">Izvēlies lietotnes valodu:</string>
+    <string name="welcome_disclaimer">Flower ir pašpalīdzības rīks. Tas neaizstāj profesionālu terapiju.</string>
+    <string name="filter_all">Viss</string>
+    <string name="filter_week">Nedēļa</string>
+    <string name="filter_month">Mēnesis</string>
+    <string name="search_hint">Meklēt ierakstus…</string>
+
+    <!-- Legacy / Stats -->
+    <string name="what_happened">Kas notika:</string>
+    <string name="nav_stats">Statistika</string>
+    <string name="stats_filtered_total">Izvēlētajā periodā</string>
+    <string name="stats_proportion_title">Ieraksti</string>
+    <string name="stats_filled_entries">Pabeigti</string>
+    <string name="stats_top_regions">Biežāk atzīmētās ķermeņa zonas</string>
+    <string name="stats_no_data">Nav reģistrētu datu</string>
+    <string name="diary_save_failed">Ierakstu neizdevās saglabāt. Mēģini vēlreiz.</string>
+    <string name="diary_delete_failed">Datus neizdevās dzēst. Mēģini vēlreiz.</string>
+    <string name="diary_entry_deleted">Ieraksts dzēsts.</string>
+    <string name="diary_entries_deleted">Visi lokālie ieraksti dzēsti.</string>
+    <string name="diary_load_failed">Neizdevās atvērt dienasgrāmatu.</string>
+    <string name="retry_action">Mēģināt vēlreiz</string>
+    <string name="diary_entry_missing">Šis ieraksts vairs nav pieejams.</string>
+    <string name="diary_export_failed">Dienasgrāmatu neizdevās eksportēt.</string>
+    <string name="diary_exported">Dienasgrāmata eksportēta.</string>
+    <string name="diary_import_failed">Neizdevās importēt šo Flower CSV failu. Ieraksti netika pievienoti.</string>
+    <string name="diary_imported">Importētie ieraksti: %1$d</string>
+    <string name="reminder_permission_explanation">Atļauj Flower paziņojumus, lai saņemtu izvēles atgādinājumus par pārdomām.</string>
+    <string name="open_notification_settings">Paziņojumu iestatījumi</string>
+    <string name="reminder_notification">Velti brīdi pārdomām, kad esi gatavs.</string>
+    <string name="body_area_setting">Rādīt ķermeņa zonas</string>
+    <string name="default_anxiety_setting">Noklusējuma trauksmes līmenis</string>
+    <string name="theme_light">Gaišs</string>
+    <string name="theme_dark">Tumšs</string>
+    <string name="save_setting">Saglabāt</string>
+    <string name="export_privacy_notice">CSV fails satur lasāmu dienasgrāmatas informāciju. Izvēlies drošu atrašanās vietu un glabā failu privāti.</string>
+    <string name="privacy_details">Privātums un dati</string>
+    <string name="privacy_explanation">Dienasgrāmatas ieraksti paliek šajā ierīcē, līdz tos eksportē. Flower izslēdz dienasgrāmatas datus un iestatījumus no Android dublēšanas un pārsūtīšanas uz citu ierīci. Eksportētie faili ir lasāmi un atrodas izvēlētajā vietā. Dzēšot visus ierakstus vai noņemot lietotni, iepriekš eksportētie faili paliek saglabātajā vietā.</string>
+    <string name="show_welcome_again">Rādīt ievadinformāciju</string>
+    <string name="search_action">Meklēt</string>
+    <string name="completed_entry_status">Pabeigts</string>
+    <string name="other_behavior_detail">Apraksti savu citu reakciju</string>
+    <string name="back_action">Atpakaļ</string>
+    <string name="chart_monthly">Ieraksti mēnesī</string>
+    <string name="chart_daily">Ieraksti dienā</string>
+    <string name="no_completed_measurements">Pabeidz ierakstu, lai salīdzinātu trauksmes līmeni.</string>
+    <string name="stats_anxiety">Trauksme pabeigtajos ierakstos</string>
+    <string name="show_chart_values">Rādīt diagrammas vērtības</string>
+    <string name="hide_chart_values">Paslēpt diagrammas vērtības</string>
+    <string name="edit_entry_title">Labot ierakstu</string>
+    <string name="body_area_setting_explanation">Ieslēdz, lai atzīmētu, kur ķermenī jūti fiziskas sajūtas. Ja nevēlies tām pievērst uzmanību, izslēdz šo iespēju, lai ieraksta forma būtu vienkāršāka.</string>
+    <string name="stats_today">Izveidoti šodien</string>
+    <string name="import_preview_title">Pārskati importējamos ierakstus</string>
+    <string name="import_preview_summary">Ieraksti šajā failā: %1$d. Identiski ieraksti netiks pievienoti. Garāki teksti priekšskatījumā ir saīsināti.</string>
+    <string name="import_preview_confirm">Importēt ierakstus</string>
+    <string name="import_preview_entry">%1$d. ieraksts · %2$s</string>
+    <string name="import_preview_completed_at">Pabeigšanas laiks</string>
+    <string name="import_preview_empty">CSV failā nav dienasgrāmatas ierakstu.</string>
+    <string name="anxiety_score">%1$d / 100</string>
+    <string name="confirm_final_anxiety">Apstiprini vērtējumu %1$d no 100</string>
+    <string name="confirm_final_anxiety_hint">Ar slīdni norādi, kā jūties šobrīd, un apstiprini vērtējumu. Tas var palikt tāds pats kā sākumā.</string>
+    <string name="diary_text_limit">Katrā dienasgrāmatas teksta laukā var ievadīt līdz %1$d rakstzīmēm.</string>
+    <string name="diary_export_limit">Dienasgrāmata pārsniedz CSV atjaunošanai pieļaujamo apjomu. Rezerves kopija netika saglabāta.</string>
+    <string name="diary_import_limit">CSV fails pārsniedz dienasgrāmatai pieļaujamo apjomu. Ieraksti netika pievienoti.</string>
+    <string name="edit_capture">Labot pirmo daļu</string>
+    <string name="edit_reflection">Labot pārdomas</string>
+    <string name="save_and_return_to_reflection">Saglabāt un atgriezties pie pārdomām</string>
+    <string name="no_pending_entries">Nav ierakstu, kas gaida pārdomas</string>
+    <string name="no_completed_entries">Vēl nav pabeigtu ierakstu</string>
+    <string name="clear_entry_search">Notīrīt meklējumu</string>
+    <string name="view_all_entries">Skatīt visus ierakstus</string>
+    <string name="discard_draft_title">Atmest nesaglabātās izmaiņas?</string>
+    <string name="discard_draft_message">Nesaglabātās izmaiņas tiks zaudētas.</string>
+    <string name="discard_draft">Atmest</string>
+    <string name="keep_editing">Turpināt labot</string>
+</resources>
