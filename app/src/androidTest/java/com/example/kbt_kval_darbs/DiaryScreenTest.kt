@@ -143,6 +143,48 @@ class DiaryScreenTest {
     }
 
     @Test
+    fun otherReactionSearchRespectsStatusAndDeletionConfirmation() {
+        val title = "Bus ride"
+        runBlocking {
+            repository.insert(CbtEntry(situation = "Unrelated", prediction = ""))
+            repository.insert(CbtEntry(
+                situation = title, prediction = "", isPending = false,
+                safetyBehaviors = setOf(SafetyBehavior.OTHER),
+                otherBehavior = "Piezvanīju draugam"
+            ))
+        }
+        setContent()
+        compose.onNodeWithText(context.getString(R.string.nav_finish_entries)).performClick()
+        compose.onNodeWithContentDescription(context.getString(R.string.search_action)).performClick()
+        compose.onNode(hasSetTextAction()).performTextInput("  ZVANĪJU  ")
+        val empty = context.getString(R.string.no_matching_entries)
+        compose.waitUntil(5_000) {
+            compose.onAllNodesWithText(empty).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText("${context.getString(R.string.completed_tab)} (1)").performClick()
+        compose.waitUntil(5_000) {
+            compose.onAllNodesWithText(title).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText(title).assertIsDisplayed()
+        compose.onNodeWithText("${context.getString(R.string.filter_all)} (2)").performClick()
+        compose.waitUntil(5_000) {
+            compose.onAllNodesWithText(title).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText("Unrelated").assertDoesNotExist()
+        val delete = context.getString(R.string.delete_entry)
+        compose.onNodeWithContentDescription(delete).performClick()
+        compose.onNodeWithText(context.getString(R.string.cancel)).performClick()
+        compose.onNodeWithText(title).assertExists()
+        assertEquals(2, runBlocking { repository.snapshot().size })
+        compose.onNodeWithContentDescription(delete).performClick()
+        compose.onNodeWithText(delete).performClick()
+        compose.waitUntil(5_000) {
+            compose.onAllNodesWithText(empty).fetchSemanticsNodes().isNotEmpty()
+        }
+        assertEquals("Unrelated", runBlocking { repository.snapshot().single().situation })
+    }
+
+    @Test
     fun completedEntryEditSurvivesRestorationAndKeepsReflection() {
         runBlocking {
             repository.insert(CbtEntry(
@@ -312,6 +354,26 @@ class DiaryScreenTest {
         assertEquals("Synthetic outcome", saved.actualOutcome)
         assertEquals(72, saved.finalAnxiety)
         assertNotNull(saved.completedAt)
+    }
+
+    @Test
+    fun deleteAllRequiresConfirmationAndCanBeCancelled() {
+        runBlocking {
+            repository.insert(CbtEntry(situation = "First", prediction = ""))
+            repository.insert(CbtEntry(situation = "Second", prediction = "", isPending = false))
+        }
+        setContent()
+        compose.onNodeWithContentDescription(context.getString(R.string.nav_settings)).performClick()
+        val deleteAll = compose.onNodeWithText(context.getString(R.string.delete_all_data))
+        deleteAll.performScrollTo().performClick()
+        compose.onNodeWithText(context.getString(R.string.cancel)).performClick()
+        assertEquals(2, runBlocking { repository.snapshot().size })
+
+        deleteAll.performScrollTo().performClick()
+        compose.onNodeWithText(context.getString(R.string.delete_entry)).performClick()
+        compose.waitUntil(5_000) {
+            runBlocking { repository.snapshot().isEmpty() }
+        }
     }
 
     @Test

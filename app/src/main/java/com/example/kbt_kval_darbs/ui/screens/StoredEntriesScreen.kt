@@ -73,6 +73,23 @@ import com.example.kbt_kval_darbs.ui.theme.PendingYellowText
 
 enum class EntriesTab { ALL, PENDING, COMPLETED }
 
+internal fun filterEntries(entries: List<CbtEntry>, tab: EntriesTab, searchQuery: String): List<CbtEntry> {
+    val query = searchQuery.trim()
+    return entries.filter { entry ->
+        val matchesTab = when (tab) {
+            EntriesTab.ALL -> true
+            EntriesTab.PENDING -> entry.isPending
+            EntriesTab.COMPLETED -> !entry.isPending
+        }
+        matchesTab && (query.isEmpty() ||
+            entry.situation.contains(query, ignoreCase = true) ||
+            entry.prediction.contains(query, ignoreCase = true) ||
+            entry.otherBehavior.contains(query, ignoreCase = true) ||
+            entry.actualOutcome.contains(query, ignoreCase = true) ||
+            entry.learnedLesson.contains(query, ignoreCase = true))
+    }
+}
+
 private sealed interface EntryListRow {
     data class Section(val title: Int) : EntryListRow
     data class Entry(val value: CbtEntry) : EntryListRow
@@ -126,14 +143,7 @@ fun StoredEntriesScreen(
         produceState<List<EntryListRow>?>(null) {
             if (searchQuery.isNotBlank()) delay(120)
             value = withContext(Dispatchers.Default) {
-                val matches = entries.filter { entry ->
-                    val tabMatches = selectedTab == EntriesTab.ALL || entry.isPending == (selectedTab == EntriesTab.PENDING)
-                    val query = searchQuery.trim()
-                    tabMatches && (query.isEmpty() || entry.situation.contains(query, ignoreCase = true) ||
-                        entry.prediction.contains(query, ignoreCase = true) ||
-                        entry.actualOutcome.contains(query, ignoreCase = true) ||
-                        entry.learnedLesson.contains(query, ignoreCase = true))
-                }
+                val matches = filterEntries(entries, selectedTab, searchQuery)
                 if (selectedTab != EntriesTab.ALL) {
                     matches.map(EntryListRow::Entry)
                 } else {

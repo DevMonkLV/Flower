@@ -9,6 +9,8 @@ import com.example.kbt_kval_darbs.data.models.StatsTimeframe
 import com.example.kbt_kval_darbs.data.models.diaryStatistics
 import com.example.kbt_kval_darbs.data.transfer.DiaryCsv
 import com.example.kbt_kval_darbs.reminders.ReflectionReminder
+import com.example.kbt_kval_darbs.ui.screens.EntriesTab
+import com.example.kbt_kval_darbs.ui.screens.filterEntries
 import java.io.StringReader
 import java.time.LocalDate
 import java.time.ZoneId
@@ -114,5 +116,36 @@ class DiaryRulesTest {
         for (frame in StatsTimeframe.entries) {
             assertEquals(2, diaryStatistics(records, frame, today, localZone).todayCount)
         }
+    }
+
+    private val pendingEntry = CbtEntry(id = 1, situation = "Tilts", prediction = "Nokavēšu")
+    private val completedEntry = CbtEntry(
+        id = 2,
+        situation = "Autobuss",
+        prediction = "Apstāšos",
+        safetyBehaviors = setOf(SafetyBehavior.OTHER),
+        otherBehavior = "Piezvanīju draugam",
+        actualOutcome = "Pasākums izdevās",
+        learnedLesson = "Varu mēģināt vēlreiz",
+        isPending = false
+    )
+    private val searchEntries = listOf(completedEntry, pendingEntry)
+
+    @Test
+    fun eachTextFieldCanBeTheOnlyMatch() {
+        assertEquals(listOf(pendingEntry), filterEntries(searchEntries, EntriesTab.ALL, "tilt"))
+        assertEquals(listOf(pendingEntry), filterEntries(searchEntries, EntriesTab.ALL, "KAVĒ"))
+        assertEquals(listOf(completedEntry), filterEntries(searchEntries, EntriesTab.ALL, "  ZVANĪJU  "))
+        assertEquals(listOf(completedEntry), filterEntries(searchEntries, EntriesTab.ALL, "izdevās"))
+        assertEquals(listOf(completedEntry), filterEntries(searchEntries, EntriesTab.ALL, "MĒĢINĀT"))
+        assertEquals(emptyList<CbtEntry>(), filterEntries(searchEntries, EntriesTab.ALL, "Vilciens"))
+    }
+
+    @Test
+    fun statusAndTextMustBothMatch() {
+        assertEquals(listOf(completedEntry), filterEntries(searchEntries, EntriesTab.COMPLETED, "draugam"))
+        assertEquals(emptyList<CbtEntry>(), filterEntries(searchEntries, EntriesTab.PENDING, "draugam"))
+        assertEquals(listOf(pendingEntry), filterEntries(searchEntries, EntriesTab.PENDING, "tilts"))
+        assertEquals(emptyList<CbtEntry>(), filterEntries(searchEntries, EntriesTab.COMPLETED, "tilts"))
     }
 }
